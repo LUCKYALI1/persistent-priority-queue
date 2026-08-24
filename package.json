@@ -1,0 +1,12 @@
+{
+  "name": "persistent-priority-queue",
+  "version": "1.0.0",
+  "description": "PostgreSQL-backed priority queue module in Node.js",
+  "main": "module.js",
+  "scripts": {
+    "start": "node example.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.3"
+  }
+}
